@@ -11,4 +11,4 @@ Welcome to GraphLib Wiki. GraphLib is a PHP library for graph manipulation. The 
 
 # Acknowledgement
 
-I thank to all GraphLib collaborators, in special to: [Frederico Carvalho](https://github.com/fredjti) e [Vítor Subhi]https://github.com/vitorsubhi).
+I thank to all GraphLib collaborators, in special to: [Frederico Carvalho](https://github.com/fredjti) e [Vítor Subhi](https://github.com/vitorsubhi).
